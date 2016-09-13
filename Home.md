@@ -6,7 +6,7 @@ As the www developed and changed many things were added in order to fill in the 
  
 Unfortunately, it is usually necessary to use, not just one, but several of these tools on any given project. This means that there is much overhead... more code, more languages, greater development costs, more complicated setup. The costs effect the server, the browser, the developer, the owner, and the user.
 
-Here is Naquadah's solution:
+##Here is Naquadah's solution:
 * Code in EMCA script (JavaScript)
 * Data in Json
 * That's all!
